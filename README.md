@@ -16,7 +16,7 @@ It provides an interactive user experience with multiple pages and **routing** f
 ## ▶️ Run the project locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/ananyasaha5/career-saathi.git
+   git clone https://github.com/ananyasaha5/CareerSaathi.git
 
 2. Navigate to the folder:
    cd career-saathi
