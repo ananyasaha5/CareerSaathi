@@ -1,0 +1,51 @@
+<html>
+<head>
+<title>globals.css</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #6aab73;}
+.s3 { color: #bcbec4;}
+.s4 { color: #bcbec4;}
+.s5 { color: #d5b778;}
+.s6 { color: #bababa;}
+.s7 { color: #56a8f5;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+globals.css</font>
+</center></td></tr></table>
+<pre>
+<span class="s1">@import </span><span class="s2">&quot;tailwindcss&quot;</span><span class="s3">;</span>
+
+<span class="s4">:</span><span class="s5">root </span><span class="s3">{</span>
+  <span class="s6">--background</span><span class="s4">: </span><span class="s7">#ffffff</span><span class="s3">;</span>
+  <span class="s6">--foreground</span><span class="s4">: </span><span class="s7">#171717</span><span class="s3">;</span>
+<span class="s3">}</span>
+
+<span class="s1">@theme </span><span class="s5">inline </span><span class="s3">{</span>
+  <span class="s6">--color-background</span><span class="s4">: </span><span class="s5">var</span><span class="s3">(</span><span class="s5">--background</span><span class="s3">);</span>
+  <span class="s6">--color-foreground</span><span class="s4">: </span><span class="s5">var</span><span class="s3">(</span><span class="s5">--foreground</span><span class="s3">);</span>
+  <span class="s6">--font-sans</span><span class="s4">: </span><span class="s5">var</span><span class="s3">(</span><span class="s5">--font-geist-sans</span><span class="s3">);</span>
+  <span class="s6">--font-mono</span><span class="s4">: </span><span class="s5">var</span><span class="s3">(</span><span class="s5">--font-geist-mono</span><span class="s3">);</span>
+<span class="s3">}</span>
+
+<span class="s1">@media </span><span class="s3">(</span><span class="s6">prefers-color-scheme</span><span class="s4">: </span><span class="s2">dark</span><span class="s3">) {</span>
+  <span class="s4">:</span><span class="s5">root </span><span class="s3">{</span>
+    <span class="s6">--background</span><span class="s4">: </span><span class="s7">#0a0a0a</span><span class="s3">;</span>
+    <span class="s6">--foreground</span><span class="s4">: </span><span class="s7">#ededed</span><span class="s3">;</span>
+  <span class="s3">}</span>
+<span class="s3">}</span>
+
+<span class="s5">body </span><span class="s3">{</span>
+  <span class="s6">background</span><span class="s4">: </span><span class="s5">var</span><span class="s3">(</span><span class="s5">--background</span><span class="s3">);</span>
+  <span class="s6">color</span><span class="s4">: </span><span class="s5">var</span><span class="s3">(</span><span class="s5">--foreground</span><span class="s3">);</span>
+  <span class="s6">font-family</span><span class="s4">: </span><span class="s2">Arial</span><span class="s3">, </span><span class="s2">Helvetica</span><span class="s3">, </span><span class="s2">sans-serif</span><span class="s3">;</span>
+<span class="s3">}</span>
+</pre>
+</body>
+</html>
